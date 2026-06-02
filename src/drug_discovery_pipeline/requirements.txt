@@ -1,0 +1,12 @@
+openai>=1.12.0
+chromadb>=0.4.22
+pydantic>=2.5.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+feedparser>=6.0.10
+pandas>=2.1.0
+rdkit>=2023.9.1
+tenacity>=8.2.3
+tiktoken>=0.5.2
+loguru>=0.7.2
+python-dotenv>=1.0.0
